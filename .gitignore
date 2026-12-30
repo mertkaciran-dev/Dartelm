@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# environment files (never commit real keys)
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# misc
+.DS_Store
+*.log
+npm-debug.log*

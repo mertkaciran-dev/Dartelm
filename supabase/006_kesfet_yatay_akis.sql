@@ -1,0 +1,3 @@
+-- 006: Keşfet yatay akış arayüzü.
+-- schema.sql ve 002-005 sonrasında çalıştırılabilir. Bu faz yalnızca mevcut videoları okur;
+-- şema, RLS policy'si, tablo izni veya Storage ayarı değişikliği gerektirmez.
